@@ -1,0 +1,11 @@
+body {
+  background-color: #fff8f6;
+}
+
+.food-emoji {
+  font-size: 3rem;
+}
+
+.success-card {
+  max-width: 520px;
+}
