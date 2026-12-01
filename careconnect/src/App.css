@@ -1,0 +1,11 @@
+body {
+  background-color: #f4f8ff;
+}
+
+.big-emoji {
+  font-size: 3rem;
+}
+
+.select-width {
+  max-width: 300px;
+}
